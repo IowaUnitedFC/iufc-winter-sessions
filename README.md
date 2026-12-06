@@ -6,9 +6,9 @@ Website: https://huston345.github.io/iufc-coaching-academy/
 
 ## Current manual
 
-`index.html` is an unchanged copy of `IUFC_Winter_Camp_2027_Academy_v20.html`, including its existing camp title, branding, content, graphics, navigation, and functionality. The repository and hosting are intended to remain a permanent academy resource beyond the winter camp.
+`index.html` is based on `IUFC_Winter_Camp_2027_Academy_v20.html`. Weekly thumbnails show available fields (3 for Weeks 1–5; 2 for Weeks 6–8) and session times. Clicking a weekly thumbnail jumps to its first activity, including clicking the currently selected week again. The original coaching content, title, branding, and graphics are preserved. The repository and hosting are intended to remain a permanent academy resource beyond the winter camp.
 
-Current SHA-256: `C748AF55B41D712B06A007B5B66DB3907ED5EDD92437BE7044C6A991C382EAB2`.
+Source v20 SHA-256: `C748AF55B41D712B06A007B5B66DB3907ED5EDD92437BE7044C6A991C382EAB2`.
 
 ## Publish future updates
 

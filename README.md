@@ -4,11 +4,11 @@ Permanent coaching resource for Iowa United FC.
 
 Website: https://huston345.github.io/iufc-coaching-academy/
 
-## Original manual
+## Current manual
 
-`index.html` is an unchanged copy of `IUFC_Winter_Camp_2027_Academy_v18.html`, including its existing camp title, branding, content, graphics, navigation, and functionality. The repository and hosting are intended to remain a permanent academy resource beyond the winter camp.
+`index.html` is an unchanged copy of `IUFC_Winter_Camp_2027_Academy_v20.html`, including its existing camp title, branding, content, graphics, navigation, and functionality. The repository and hosting are intended to remain a permanent academy resource beyond the winter camp.
 
-Original SHA-256: `D99A6120FBF2D6FFE8AF7CA0E994227C13636DAF39066E25DC3F94074D8262D7`.
+Current SHA-256: `C748AF55B41D712B06A007B5B66DB3907ED5EDD92437BE7044C6A991C382EAB2`.
 
 ## Publish future updates
 

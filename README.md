@@ -2,7 +2,7 @@
 
 Permanent coaching resource for Iowa United FC.
 
-Website: https://huston345.github.io/iufc-coaching-academy/
+Website: https://iowaunitedfc.github.io/iufc-coaching-academy/
 
 ## Current manual
 
